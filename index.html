@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traveling</title>
+  <link rel="shortcut icon" href="./assets/avion.png" type="image/x-icon">
+
+  <!-- Lien vers ton CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+</head>
+<body>
+
+  <!-- Barre de navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary  my-3 mx-2 px-3">
+    <div class="container">
+      <img src="./assets/h.png" alt="avion" width="60" class="me-2">
+      <a class="navbar-brand fw-bold" href="#">Traveling</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="#voyages">Circuits</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Section Héros -->
+  <section id="home" class="hero text-white text-center d-flex align-items-center justify-content-center" style="background: url('./assets/tunisia_tunisi_foto_i._fornasiero.jpg') center/cover no-repeat; height: 50vh;">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Explorez le Monde</h1>
+      <p class="lead">Découvrez des destinations incroyables avec nos circuits organisés.</p>
+      <a href="#destinations" class="btn btn-light btn-lg mt-3">Voir les Destinations</a>
+    </div>
+  </section>
+
+  <!-- Section Destinations -->
+  <section id="destinations" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold">Nos Destinations</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <img src="./assets/sidibou.jpg" class="card-img-top" alt="Sidi Bou Saïd">
+            <div class="card-body">
+              <h5 class="card-title">Sidi Bou Saïd</h5>
+              <p class="card-text">Un charmant village bleu et blanc situé sur une colline au bord de la mer. Très photogénique et calme.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <img src="./assets/la-marsa-tunisie.jpg" class="card-img-top" alt="La Marsa">
+            <div class="card-body">
+              <h5 class="card-title">La Marsa</h5>
+              <p class="card-text">Une zone chic et moderne en bord de mer, avec des cafés, des restaurants et une belle plage.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <img src="./assets/medina_tunis.jpg" class="card-img-top" alt="La Médina de Tunis">
+            <div class="card-body">
+              <h5 class="card-title">La Médina de Tunis</h5>
+              <p class="card-text">Le vieux centre historique de la ville, avec ses ruelles étroites, ses souks et ses magnifiques portes décorées.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- Section Voyages -->
+<section id="voyages" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Nos Circuits à Tunis</h2>
+
+    <div class="accordion" id="accordionVoyages">
+
+      <!-- Circuit 1 : Sidi Bou Saïd -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingSidiBou">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSidiBou">
+            Escapade à Sidi Bou Saïd
+          </button>
+        </h2>
+        <div id="collapseSidiBou" class="accordion-collapse collapse show" data-bs-parent="#accordionVoyages">
+          <div class="accordion-body">
+            Découvrez le charme du village bleu et blanc, ses ruelles typiques, et la vue imprenable sur la mer. 
+            Profitez d’un café au célèbre <strong>Café des Délices</strong> et visitez les galeries d’art locales.  
+            <a href="#">Voir les détails</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Circuit 2 : La Marsa -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingMarsa">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMarsa">
+            Détente à La Marsa
+          </button>
+        </h2>
+        <div id="collapseMarsa" class="accordion-collapse collapse" data-bs-parent="#accordionVoyages">
+          <div class="accordion-body">
+            Passez une journée à La Marsa, entre plage, promenade sur la corniche et déjeuner dans un restaurant en bord de mer.
+            Un endroit parfait pour se détendre et admirer le coucher du soleil.  
+            <a href="#">Voir les détails</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Circuit 3 : La Médina -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingMedina">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMedina">
+            Visite de la Médina de Tunis
+          </button>
+        </h2>
+        <div id="collapseMedina" class="accordion-collapse collapse" data-bs-parent="#accordionVoyages">
+          <div class="accordion-body">
+            Explorez le cœur historique de Tunis : les souks colorés, la <strong>Mosquée Zitouna</strong> et les ruelles animées.
+            Une immersion dans la culture tunisienne authentique.  
+            <a href="#">Voir les détails</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Section Contact -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold">Contactez-nous</h2>
+      <form class="mx-auto" style="max-width: 600px;">
+        <div class="mb-3">
+          <label for="name" class="form-label">Nom</label>
+          <input type="text" class="form-control" id="name" required>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Adresse électronique</label>
+          <input type="email" class="form-control" id="email" required>
+        </div>
+        <div class="mb-3">
+          <label for="destination" class="form-label">Destination d'intérêt</label>
+          <select class="form-select" id="destination" required>
+            <option value="">Choisir...</option>
+            <option value="paris">Sidi Bou Saïd</option>
+            <option value="tokyo">La Marsa</option>
+            <option value="bali">La Médina de Tunis</option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">Message</label>
+          <textarea class="form-control" id="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Envoyer</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer class="footer bg-dark text-white text-center py-3">
+    <div class="container">
+      <p class="mb-2">&copy; 2025 Agence de Voyage - Tous droits réservés.</p>
+      <div>
+        <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+</body>
+</html>
